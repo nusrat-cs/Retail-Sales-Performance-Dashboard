@@ -1,0 +1,401 @@
+﻿customer_id,customer_name,segment,state,region,signup_date
+C0001,Customer 0001,Consumer,TN,South,2023-03-19
+C0002,Customer 0002,Consumer,GA,East,2023-04-20
+C0003,Customer 0003,Consumer,TN,South,2022-05-05
+C0004,Customer 0004,Consumer,OR,West,2022-05-08
+C0005,Customer 0005,Corporate,LA,South,2023-04-13
+C0006,Customer 0006,Corporate,NV,West,2022-01-17
+C0007,Customer 0007,Consumer,FL,South,2022-09-01
+C0008,Customer 0008,Consumer,LA,South,2023-12-22
+C0009,Customer 0009,Consumer,NC,East,2022-11-27
+C0010,Customer 0010,Corporate,AZ,West,2023-02-06
+C0011,Customer 0011,Corporate,MN,Central,2023-10-31
+C0012,Customer 0012,Consumer,WA,West,2022-01-07
+C0013,Customer 0013,Corporate,IL,Central,2023-05-26
+C0014,Customer 0014,Consumer,CO,Central,2022-07-18
+C0015,Customer 0015,Consumer,TN,South,2022-10-25
+C0016,Customer 0016,Corporate,FL,South,2023-05-09
+C0017,Customer 0017,Consumer,MA,East,2022-08-21
+C0018,Customer 0018,Small Business,NY,East,2023-11-26
+C0019,Customer 0019,Consumer,MN,Central,2022-08-01
+C0020,Customer 0020,Corporate,OK,Central,2023-04-05
+C0021,Customer 0021,Consumer,MS,South,2022-08-21
+C0022,Customer 0022,Consumer,NV,West,2023-10-07
+C0023,Customer 0023,Consumer,MS,South,2022-12-18
+C0024,Customer 0024,Consumer,LA,South,2022-09-18
+C0025,Customer 0025,Consumer,MS,South,2023-02-01
+C0026,Customer 0026,Small Business,OR,West,2022-07-31
+C0027,Customer 0027,Corporate,NV,West,2023-04-15
+C0028,Customer 0028,Consumer,NV,West,2022-02-19
+C0029,Customer 0029,Small Business,NY,East,2023-12-19
+C0030,Customer 0030,Consumer,TX,Central,2023-07-05
+C0031,Customer 0031,Consumer,NY,East,2022-07-25
+C0032,Customer 0032,Corporate,OR,West,2022-10-14
+C0033,Customer 0033,Consumer,IL,Central,2022-08-31
+C0034,Customer 0034,Consumer,PA,East,2022-05-29
+C0035,Customer 0035,Consumer,NY,East,2023-06-08
+C0036,Customer 0036,Consumer,AL,South,2022-02-03
+C0037,Customer 0037,Corporate,WA,West,2023-09-15
+C0038,Customer 0038,Corporate,CA,West,2023-07-20
+C0039,Customer 0039,Consumer,PA,East,2022-12-07
+C0040,Customer 0040,Consumer,WA,West,2023-07-08
+C0041,Customer 0041,Consumer,AZ,West,2023-04-05
+C0042,Customer 0042,Consumer,TX,Central,2022-05-02
+C0043,Customer 0043,Corporate,OR,West,2023-12-04
+C0044,Customer 0044,Consumer,AL,South,2023-12-26
+C0045,Customer 0045,Small Business,MN,Central,2023-06-09
+C0046,Customer 0046,Corporate,TX,Central,2022-01-11
+C0047,Customer 0047,Consumer,MS,South,2022-11-13
+C0048,Customer 0048,Consumer,FL,South,2022-11-29
+C0049,Customer 0049,Consumer,NV,West,2023-12-03
+C0050,Customer 0050,Consumer,GA,East,2022-06-30
+C0051,Customer 0051,Consumer,WA,West,2023-02-04
+C0052,Customer 0052,Consumer,NC,East,2022-01-02
+C0053,Customer 0053,Consumer,TX,Central,2023-02-17
+C0054,Customer 0054,Small Business,CA,West,2022-09-06
+C0055,Customer 0055,Small Business,WA,West,2023-04-29
+C0056,Customer 0056,Consumer,CO,Central,2022-03-27
+C0057,Customer 0057,Consumer,OR,West,2023-04-20
+C0058,Customer 0058,Consumer,MN,Central,2023-07-28
+C0059,Customer 0059,Consumer,OR,West,2023-05-18
+C0060,Customer 0060,Consumer,TN,South,2023-04-07
+C0061,Customer 0061,Consumer,OR,West,2022-10-29
+C0062,Customer 0062,Corporate,FL,South,2023-05-12
+C0063,Customer 0063,Corporate,MA,East,2022-08-16
+C0064,Customer 0064,Consumer,NV,West,2023-03-18
+C0065,Customer 0065,Consumer,IL,Central,2023-07-29
+C0066,Customer 0066,Corporate,CA,West,2023-04-18
+C0067,Customer 0067,Consumer,MN,Central,2023-12-12
+C0068,Customer 0068,Consumer,TN,South,2022-09-04
+C0069,Customer 0069,Corporate,LA,South,2023-05-15
+C0070,Customer 0070,Consumer,FL,South,2022-07-28
+C0071,Customer 0071,Consumer,MN,Central,2022-11-01
+C0072,Customer 0072,Consumer,AL,South,2023-04-17
+C0073,Customer 0073,Consumer,NY,East,2022-01-08
+C0074,Customer 0074,Corporate,NY,East,2023-10-31
+C0075,Customer 0075,Consumer,NV,West,2022-03-04
+C0076,Customer 0076,Corporate,MN,Central,2022-02-17
+C0077,Customer 0077,Small Business,PA,East,2023-08-14
+C0078,Customer 0078,Consumer,NV,West,2023-08-28
+C0079,Customer 0079,Corporate,NC,East,2023-10-28
+C0080,Customer 0080,Consumer,TN,South,2023-02-14
+C0081,Customer 0081,Corporate,PA,East,2023-11-28
+C0082,Customer 0082,Consumer,NC,East,2023-08-17
+C0083,Customer 0083,Consumer,CA,West,2022-02-09
+C0084,Customer 0084,Consumer,OK,Central,2023-04-26
+C0085,Customer 0085,Corporate,NY,East,2022-06-02
+C0086,Customer 0086,Corporate,CA,West,2022-09-12
+C0087,Customer 0087,Consumer,MN,Central,2023-08-21
+C0088,Customer 0088,Consumer,NC,East,2022-08-05
+C0089,Customer 0089,Corporate,AL,South,2023-11-19
+C0090,Customer 0090,Consumer,LA,South,2022-12-30
+C0091,Customer 0091,Consumer,WA,West,2022-10-28
+C0092,Customer 0092,Consumer,AZ,West,2023-01-15
+C0093,Customer 0093,Corporate,MN,Central,2022-11-26
+C0094,Customer 0094,Corporate,LA,South,2022-11-16
+C0095,Customer 0095,Small Business,CA,West,2023-08-01
+C0096,Customer 0096,Consumer,PA,East,2022-12-22
+C0097,Customer 0097,Small Business,MS,South,2023-01-26
+C0098,Customer 0098,Small Business,AZ,West,2022-12-06
+C0099,Customer 0099,Small Business,AZ,West,2022-05-14
+C0100,Customer 0100,Corporate,IL,Central,2023-10-29
+C0101,Customer 0101,Consumer,TX,Central,2022-05-31
+C0102,Customer 0102,Corporate,TN,South,2022-03-01
+C0103,Customer 0103,Consumer,LA,South,2023-10-20
+C0104,Customer 0104,Consumer,NY,East,2023-04-13
+C0105,Customer 0105,Consumer,AL,South,2022-05-01
+C0106,Customer 0106,Corporate,MN,Central,2023-08-07
+C0107,Customer 0107,Small Business,MN,Central,2022-03-22
+C0108,Customer 0108,Consumer,OR,West,2023-12-16
+C0109,Customer 0109,Consumer,OK,Central,2022-05-30
+C0110,Customer 0110,Small Business,AL,South,2023-10-28
+C0111,Customer 0111,Consumer,PA,East,2022-11-21
+C0112,Customer 0112,Corporate,NC,East,2022-12-05
+C0113,Customer 0113,Small Business,MN,Central,2023-12-28
+C0114,Customer 0114,Consumer,NC,East,2022-12-18
+C0115,Customer 0115,Consumer,WA,West,2022-06-29
+C0116,Customer 0116,Consumer,WA,West,2023-07-01
+C0117,Customer 0117,Small Business,GA,East,2022-11-25
+C0118,Customer 0118,Consumer,TX,Central,2022-09-29
+C0119,Customer 0119,Corporate,CO,Central,2023-04-25
+C0120,Customer 0120,Consumer,LA,South,2023-06-15
+C0121,Customer 0121,Small Business,NV,West,2023-08-29
+C0122,Customer 0122,Consumer,AZ,West,2023-12-12
+C0123,Customer 0123,Corporate,WA,West,2023-01-25
+C0124,Customer 0124,Consumer,TN,South,2023-10-14
+C0125,Customer 0125,Corporate,MN,Central,2023-02-10
+C0126,Customer 0126,Consumer,AZ,West,2023-07-29
+C0127,Customer 0127,Consumer,MA,East,2023-06-20
+C0128,Customer 0128,Corporate,AZ,West,2022-12-06
+C0129,Customer 0129,Corporate,PA,East,2022-08-11
+C0130,Customer 0130,Small Business,TX,Central,2022-10-13
+C0131,Customer 0131,Corporate,AL,South,2022-08-01
+C0132,Customer 0132,Corporate,OR,West,2023-09-14
+C0133,Customer 0133,Small Business,WA,West,2022-08-05
+C0134,Customer 0134,Corporate,MS,South,2022-08-13
+C0135,Customer 0135,Consumer,NV,West,2023-04-24
+C0136,Customer 0136,Corporate,MA,East,2022-09-30
+C0137,Customer 0137,Small Business,AL,South,2023-10-05
+C0138,Customer 0138,Consumer,WA,West,2022-01-12
+C0139,Customer 0139,Consumer,NY,East,2022-05-19
+C0140,Customer 0140,Consumer,PA,East,2022-05-14
+C0141,Customer 0141,Consumer,FL,South,2023-10-02
+C0142,Customer 0142,Corporate,FL,South,2022-09-29
+C0143,Customer 0143,Small Business,CO,Central,2022-01-30
+C0144,Customer 0144,Consumer,OK,Central,2022-06-13
+C0145,Customer 0145,Consumer,MN,Central,2022-01-30
+C0146,Customer 0146,Corporate,MA,East,2022-03-16
+C0147,Customer 0147,Consumer,NC,East,2022-05-01
+C0148,Customer 0148,Small Business,LA,South,2022-11-10
+C0149,Customer 0149,Corporate,MS,South,2023-01-14
+C0150,Customer 0150,Corporate,LA,South,2022-04-01
+C0151,Customer 0151,Consumer,CO,Central,2023-11-03
+C0152,Customer 0152,Small Business,IL,Central,2023-11-05
+C0153,Customer 0153,Consumer,NY,East,2023-05-30
+C0154,Customer 0154,Consumer,AL,South,2022-01-17
+C0155,Customer 0155,Small Business,IL,Central,2023-11-22
+C0156,Customer 0156,Small Business,GA,East,2023-07-11
+C0157,Customer 0157,Consumer,AL,South,2023-07-09
+C0158,Customer 0158,Consumer,NY,East,2022-09-21
+C0159,Customer 0159,Consumer,WA,West,2022-05-02
+C0160,Customer 0160,Corporate,PA,East,2022-05-10
+C0161,Customer 0161,Consumer,PA,East,2023-02-22
+C0162,Customer 0162,Consumer,TN,South,2023-02-27
+C0163,Customer 0163,Consumer,OR,West,2022-02-27
+C0164,Customer 0164,Small Business,NV,West,2022-08-24
+C0165,Customer 0165,Consumer,MN,Central,2022-10-09
+C0166,Customer 0166,Consumer,MN,Central,2022-12-21
+C0167,Customer 0167,Corporate,NY,East,2022-10-20
+C0168,Customer 0168,Corporate,FL,South,2023-05-17
+C0169,Customer 0169,Consumer,LA,South,2022-01-06
+C0170,Customer 0170,Consumer,OR,West,2023-08-29
+C0171,Customer 0171,Consumer,TX,Central,2023-06-28
+C0172,Customer 0172,Consumer,MS,South,2023-07-12
+C0173,Customer 0173,Consumer,NC,East,2023-12-25
+C0174,Customer 0174,Small Business,IL,Central,2022-04-16
+C0175,Customer 0175,Consumer,NV,West,2023-03-02
+C0176,Customer 0176,Consumer,CO,Central,2022-11-23
+C0177,Customer 0177,Consumer,TN,South,2022-05-14
+C0178,Customer 0178,Corporate,OR,West,2023-11-26
+C0179,Customer 0179,Consumer,GA,East,2023-05-21
+C0180,Customer 0180,Consumer,AZ,West,2022-05-06
+C0181,Customer 0181,Corporate,WA,West,2023-04-28
+C0182,Customer 0182,Consumer,IL,Central,2022-05-05
+C0183,Customer 0183,Consumer,MA,East,2023-04-14
+C0184,Customer 0184,Consumer,FL,South,2022-01-07
+C0185,Customer 0185,Consumer,TN,South,2022-03-23
+C0186,Customer 0186,Corporate,NV,West,2022-10-27
+C0187,Customer 0187,Consumer,NY,East,2023-09-01
+C0188,Customer 0188,Corporate,MS,South,2023-04-03
+C0189,Customer 0189,Small Business,FL,South,2023-06-14
+C0190,Customer 0190,Consumer,GA,East,2022-01-19
+C0191,Customer 0191,Consumer,OR,West,2023-05-04
+C0192,Customer 0192,Consumer,MS,South,2023-05-18
+C0193,Customer 0193,Consumer,MS,South,2023-08-08
+C0194,Customer 0194,Small Business,NV,West,2022-04-23
+C0195,Customer 0195,Consumer,OR,West,2023-03-31
+C0196,Customer 0196,Consumer,WA,West,2022-06-18
+C0197,Customer 0197,Consumer,MN,Central,2022-05-06
+C0198,Customer 0198,Consumer,MA,East,2023-02-23
+C0199,Customer 0199,Consumer,NY,East,2023-05-23
+C0200,Customer 0200,Small Business,OR,West,2022-03-26
+C0201,Customer 0201,Small Business,AL,South,2023-04-02
+C0202,Customer 0202,Corporate,NV,West,2022-12-01
+C0203,Customer 0203,Corporate,NV,West,2023-08-25
+C0204,Customer 0204,Consumer,NY,East,2023-10-15
+C0205,Customer 0205,Corporate,IL,Central,2022-03-24
+C0206,Customer 0206,Consumer,PA,East,2022-01-08
+C0207,Customer 0207,Consumer,CA,West,2023-07-02
+C0208,Customer 0208,Consumer,LA,South,2023-06-23
+C0209,Customer 0209,Consumer,GA,East,2022-04-09
+C0210,Customer 0210,Consumer,TX,Central,2023-07-05
+C0211,Customer 0211,Corporate,MS,South,2022-09-19
+C0212,Customer 0212,Corporate,AL,South,2023-09-30
+C0213,Customer 0213,Consumer,TN,South,2023-10-02
+C0214,Customer 0214,Consumer,TX,Central,2023-11-30
+C0215,Customer 0215,Small Business,MN,Central,2023-01-05
+C0216,Customer 0216,Corporate,NC,East,2022-10-02
+C0217,Customer 0217,Corporate,PA,East,2022-06-21
+C0218,Customer 0218,Consumer,CA,West,2023-11-15
+C0219,Customer 0219,Consumer,MS,South,2022-03-08
+C0220,Customer 0220,Small Business,AZ,West,2023-06-18
+C0221,Customer 0221,Consumer,AL,South,2022-06-22
+C0222,Customer 0222,Consumer,OR,West,2023-12-30
+C0223,Customer 0223,Small Business,NC,East,2022-11-09
+C0224,Customer 0224,Consumer,CA,West,2023-06-26
+C0225,Customer 0225,Small Business,MN,Central,2022-01-01
+C0226,Customer 0226,Consumer,AZ,West,2022-06-19
+C0227,Customer 0227,Consumer,AL,South,2022-05-22
+C0228,Customer 0228,Consumer,OK,Central,2022-08-26
+C0229,Customer 0229,Consumer,NV,West,2022-11-21
+C0230,Customer 0230,Consumer,NC,East,2022-11-05
+C0231,Customer 0231,Consumer,TX,Central,2022-11-19
+C0232,Customer 0232,Small Business,FL,South,2023-06-15
+C0233,Customer 0233,Consumer,CA,West,2022-09-07
+C0234,Customer 0234,Corporate,LA,South,2023-04-03
+C0235,Customer 0235,Consumer,CO,Central,2022-08-21
+C0236,Customer 0236,Consumer,TX,Central,2022-06-13
+C0237,Customer 0237,Consumer,NC,East,2023-12-02
+C0238,Customer 0238,Consumer,CO,Central,2023-01-17
+C0239,Customer 0239,Corporate,MS,South,2023-12-19
+C0240,Customer 0240,Consumer,NC,East,2023-12-13
+C0241,Customer 0241,Consumer,NY,East,2023-10-16
+C0242,Customer 0242,Small Business,CO,Central,2022-08-07
+C0243,Customer 0243,Consumer,FL,South,2022-05-10
+C0244,Customer 0244,Small Business,OR,West,2023-11-06
+C0245,Customer 0245,Corporate,NC,East,2023-07-28
+C0246,Customer 0246,Consumer,AZ,West,2022-02-16
+C0247,Customer 0247,Consumer,PA,East,2023-06-27
+C0248,Customer 0248,Consumer,CO,Central,2022-03-22
+C0249,Customer 0249,Consumer,WA,West,2023-12-19
+C0250,Customer 0250,Corporate,IL,Central,2022-01-22
+C0251,Customer 0251,Small Business,CA,West,2022-08-19
+C0252,Customer 0252,Consumer,AL,South,2022-05-31
+C0253,Customer 0253,Small Business,AL,South,2023-06-26
+C0254,Customer 0254,Consumer,CO,Central,2023-11-29
+C0255,Customer 0255,Corporate,OK,Central,2022-08-11
+C0256,Customer 0256,Consumer,NY,East,2022-04-22
+C0257,Customer 0257,Corporate,MS,South,2023-10-24
+C0258,Customer 0258,Corporate,FL,South,2022-02-22
+C0259,Customer 0259,Small Business,AL,South,2022-09-16
+C0260,Customer 0260,Consumer,FL,South,2022-04-20
+C0261,Customer 0261,Consumer,GA,East,2023-12-05
+C0262,Customer 0262,Consumer,FL,South,2023-07-03
+C0263,Customer 0263,Consumer,OR,West,2023-03-08
+C0264,Customer 0264,Consumer,LA,South,2023-06-12
+C0265,Customer 0265,Consumer,NV,West,2023-03-09
+C0266,Customer 0266,Corporate,MA,East,2022-07-20
+C0267,Customer 0267,Corporate,FL,South,2023-05-10
+C0268,Customer 0268,Corporate,NV,West,2023-12-31
+C0269,Customer 0269,Consumer,CA,West,2022-05-14
+C0270,Customer 0270,Consumer,FL,South,2022-02-25
+C0271,Customer 0271,Corporate,MA,East,2023-08-14
+C0272,Customer 0272,Consumer,IL,Central,2022-12-13
+C0273,Customer 0273,Consumer,CA,West,2023-04-08
+C0274,Customer 0274,Consumer,MA,East,2022-01-31
+C0275,Customer 0275,Corporate,NV,West,2022-01-13
+C0276,Customer 0276,Consumer,MN,Central,2022-08-20
+C0277,Customer 0277,Consumer,NC,East,2022-11-10
+C0278,Customer 0278,Consumer,TN,South,2023-08-16
+C0279,Customer 0279,Consumer,CO,Central,2022-07-17
+C0280,Customer 0280,Corporate,IL,Central,2023-07-11
+C0281,Customer 0281,Small Business,PA,East,2022-02-08
+C0282,Customer 0282,Small Business,CA,West,2022-07-23
+C0283,Customer 0283,Small Business,GA,East,2022-04-14
+C0284,Customer 0284,Consumer,AL,South,2023-01-29
+C0285,Customer 0285,Consumer,TX,Central,2022-08-09
+C0286,Customer 0286,Corporate,AZ,West,2022-02-26
+C0287,Customer 0287,Consumer,CO,Central,2022-02-25
+C0288,Customer 0288,Consumer,GA,East,2023-06-09
+C0289,Customer 0289,Consumer,PA,East,2023-11-20
+C0290,Customer 0290,Consumer,AL,South,2023-12-21
+C0291,Customer 0291,Small Business,OK,Central,2022-08-21
+C0292,Customer 0292,Small Business,MN,Central,2022-03-25
+C0293,Customer 0293,Consumer,FL,South,2022-08-04
+C0294,Customer 0294,Consumer,NV,West,2022-06-24
+C0295,Customer 0295,Corporate,TN,South,2023-11-03
+C0296,Customer 0296,Consumer,TN,South,2023-09-01
+C0297,Customer 0297,Small Business,AZ,West,2022-11-27
+C0298,Customer 0298,Corporate,NV,West,2022-04-10
+C0299,Customer 0299,Corporate,OR,West,2023-04-06
+C0300,Customer 0300,Consumer,TX,Central,2023-05-13
+C0301,Customer 0301,Consumer,GA,East,2022-03-07
+C0302,Customer 0302,Consumer,TN,South,2022-05-24
+C0303,Customer 0303,Consumer,MN,Central,2023-06-29
+C0304,Customer 0304,Corporate,CO,Central,2022-06-07
+C0305,Customer 0305,Small Business,WA,West,2023-07-09
+C0306,Customer 0306,Consumer,CO,Central,2023-07-01
+C0307,Customer 0307,Consumer,MN,Central,2022-01-26
+C0308,Customer 0308,Consumer,TX,Central,2023-07-16
+C0309,Customer 0309,Small Business,NC,East,2023-09-04
+C0310,Customer 0310,Corporate,PA,East,2022-08-04
+C0311,Customer 0311,Consumer,IL,Central,2023-10-21
+C0312,Customer 0312,Corporate,MN,Central,2023-05-28
+C0313,Customer 0313,Consumer,MS,South,2023-07-24
+C0314,Customer 0314,Consumer,NC,East,2022-03-11
+C0315,Customer 0315,Corporate,WA,West,2022-04-25
+C0316,Customer 0316,Consumer,GA,East,2023-12-18
+C0317,Customer 0317,Corporate,OR,West,2022-06-19
+C0318,Customer 0318,Consumer,MA,East,2022-02-11
+C0319,Customer 0319,Consumer,AL,South,2022-06-25
+C0320,Customer 0320,Small Business,TX,Central,2023-04-26
+C0321,Customer 0321,Corporate,CA,West,2023-02-01
+C0322,Customer 0322,Consumer,NC,East,2022-05-17
+C0323,Customer 0323,Consumer,CO,Central,2022-02-11
+C0324,Customer 0324,Consumer,CA,West,2023-05-13
+C0325,Customer 0325,Consumer,GA,East,2022-01-10
+C0326,Customer 0326,Consumer,IL,Central,2023-09-30
+C0327,Customer 0327,Consumer,MS,South,2023-02-01
+C0328,Customer 0328,Consumer,MN,Central,2023-02-16
+C0329,Customer 0329,Consumer,IL,Central,2022-09-04
+C0330,Customer 0330,Consumer,OR,West,2023-06-08
+C0331,Customer 0331,Corporate,AL,South,2022-06-08
+C0332,Customer 0332,Consumer,AL,South,2023-10-02
+C0333,Customer 0333,Corporate,GA,East,2023-12-15
+C0334,Customer 0334,Consumer,LA,South,2022-04-07
+C0335,Customer 0335,Small Business,NY,East,2023-09-03
+C0336,Customer 0336,Small Business,CO,Central,2023-08-02
+C0337,Customer 0337,Small Business,MA,East,2022-02-28
+C0338,Customer 0338,Consumer,CO,Central,2023-03-18
+C0339,Customer 0339,Corporate,NC,East,2022-03-28
+C0340,Customer 0340,Consumer,NC,East,2022-03-25
+C0341,Customer 0341,Consumer,IL,Central,2023-10-06
+C0342,Customer 0342,Consumer,NY,East,2022-05-24
+C0343,Customer 0343,Small Business,OK,Central,2023-01-31
+C0344,Customer 0344,Consumer,GA,East,2023-04-16
+C0345,Customer 0345,Consumer,NV,West,2023-04-01
+C0346,Customer 0346,Consumer,CO,Central,2023-11-22
+C0347,Customer 0347,Consumer,AZ,West,2022-02-15
+C0348,Customer 0348,Consumer,OK,Central,2022-02-25
+C0349,Customer 0349,Small Business,NV,West,2023-03-27
+C0350,Customer 0350,Small Business,TX,Central,2023-01-02
+C0351,Customer 0351,Consumer,TN,South,2023-05-08
+C0352,Customer 0352,Consumer,NY,East,2023-12-11
+C0353,Customer 0353,Corporate,MN,Central,2023-07-19
+C0354,Customer 0354,Small Business,OK,Central,2023-06-05
+C0355,Customer 0355,Small Business,NC,East,2023-09-13
+C0356,Customer 0356,Corporate,IL,Central,2023-10-08
+C0357,Customer 0357,Corporate,OR,West,2023-05-20
+C0358,Customer 0358,Consumer,CO,Central,2023-11-18
+C0359,Customer 0359,Consumer,CA,West,2022-12-04
+C0360,Customer 0360,Small Business,WA,West,2022-03-04
+C0361,Customer 0361,Consumer,OR,West,2023-08-15
+C0362,Customer 0362,Small Business,AZ,West,2023-03-28
+C0363,Customer 0363,Small Business,CA,West,2023-11-05
+C0364,Customer 0364,Consumer,AL,South,2023-05-26
+C0365,Customer 0365,Consumer,TN,South,2023-03-07
+C0366,Customer 0366,Consumer,WA,West,2023-03-17
+C0367,Customer 0367,Consumer,IL,Central,2023-04-19
+C0368,Customer 0368,Small Business,TX,Central,2022-10-15
+C0369,Customer 0369,Consumer,NV,West,2022-03-12
+C0370,Customer 0370,Small Business,PA,East,2022-11-14
+C0371,Customer 0371,Small Business,NC,East,2022-10-13
+C0372,Customer 0372,Small Business,TN,South,2022-07-06
+C0373,Customer 0373,Consumer,NC,East,2022-06-05
+C0374,Customer 0374,Consumer,MN,Central,2022-04-09
+C0375,Customer 0375,Consumer,LA,South,2023-05-15
+C0376,Customer 0376,Consumer,CO,Central,2023-01-22
+C0377,Customer 0377,Small Business,LA,South,2022-07-24
+C0378,Customer 0378,Consumer,GA,East,2022-12-20
+C0379,Customer 0379,Consumer,NV,West,2023-08-02
+C0380,Customer 0380,Corporate,TX,Central,2022-04-17
+C0381,Customer 0381,Consumer,AL,South,2023-10-26
+C0382,Customer 0382,Corporate,MA,East,2022-04-14
+C0383,Customer 0383,Corporate,AL,South,2022-10-23
+C0384,Customer 0384,Consumer,MA,East,2022-12-09
+C0385,Customer 0385,Consumer,CO,Central,2022-01-16
+C0386,Customer 0386,Consumer,MA,East,2022-03-03
+C0387,Customer 0387,Corporate,CO,Central,2022-06-02
+C0388,Customer 0388,Consumer,MA,East,2023-03-02
+C0389,Customer 0389,Consumer,AZ,West,2022-02-23
+C0390,Customer 0390,Consumer,AZ,West,2023-03-25
+C0391,Customer 0391,Consumer,TX,Central,2022-12-05
+C0392,Customer 0392,Corporate,TN,South,2023-11-19
+C0393,Customer 0393,Consumer,OR,West,2022-10-09
+C0394,Customer 0394,Consumer,FL,South,2023-03-07
+C0395,Customer 0395,Corporate,PA,East,2023-11-27
+C0396,Customer 0396,Consumer,NY,East,2023-12-04
+C0397,Customer 0397,Consumer,TX,Central,2022-09-27
+C0398,Customer 0398,Small Business,NY,East,2022-12-20
+C0399,Customer 0399,Small Business,FL,South,2022-05-26
+C0400,Customer 0400,Consumer,GA,East,2022-06-15

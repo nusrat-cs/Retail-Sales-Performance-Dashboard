@@ -1,0 +1,73 @@
+﻿product_id,product_name,category,subcategory,unit_price,unit_cost
+P001,Keyboards Model 1,Technology,Accessories,226.0,106.76
+P002,Keyboards Model 2,Technology,Accessories,91.46,55.13
+P003,Keyboards Model 3,Technology,Accessories,88.95,37.47
+P004,Mice Model 1,Technology,Accessories,53.2,28.11
+P005,Mice Model 2,Technology,Accessories,50.92,30.48
+P006,Mice Model 3,Technology,Accessories,101.76,53.24
+P007,Cables Model 1,Technology,Accessories,217.36,107.25
+P008,Cables Model 2,Technology,Accessories,221.31,124.08
+P009,Cables Model 3,Technology,Accessories,86.81,38.85
+P010,Monitors Model 1,Technology,Devices,166.84,88.62
+P011,Monitors Model 2,Technology,Devices,219.42,126.45
+P012,Monitors Model 3,Technology,Devices,208.55,127.92
+P013,Printers Model 1,Technology,Devices,17.75,8.5
+P014,Printers Model 2,Technology,Devices,152.59,70.15
+P015,Printers Model 3,Technology,Devices,153.39,102.98
+P016,Storage Model 1,Technology,Devices,96.51,51.35
+P017,Storage Model 2,Technology,Devices,111.01,66.04
+P018,Storage Model 3,Technology,Devices,214.37,117.8
+P019,Copy Paper Model 1,Office Supplies,Paper,130.34,63.31
+P020,Copy Paper Model 2,Office Supplies,Paper,169.47,83.59
+P021,Copy Paper Model 3,Office Supplies,Paper,118.69,68.61
+P022,Notebooks Model 1,Office Supplies,Paper,102.27,57.11
+P023,Notebooks Model 2,Office Supplies,Paper,207.73,118.39
+P024,Notebooks Model 3,Office Supplies,Paper,180.99,119.95
+P025,Labels Model 1,Office Supplies,Paper,170.14,91.49
+P026,Labels Model 2,Office Supplies,Paper,117.18,84.09
+P027,Labels Model 3,Office Supplies,Paper,237.37,106.53
+P028,Binders Model 1,Office Supplies,Organization,228.83,159.56
+P029,Binders Model 2,Office Supplies,Organization,72.35,42.91
+P030,Binders Model 3,Office Supplies,Organization,97.34,64.5
+P031,Storage Boxes Model 1,Office Supplies,Organization,82.21,35.28
+P032,Storage Boxes Model 2,Office Supplies,Organization,224.36,155.08
+P033,Storage Boxes Model 3,Office Supplies,Organization,42.76,27.76
+P034,Desk Organizers Model 1,Office Supplies,Organization,142.37,83.59
+P035,Desk Organizers Model 2,Office Supplies,Organization,130.25,81.55
+P036,Desk Organizers Model 3,Office Supplies,Organization,134.08,75.44
+P037,Office Chairs Model 1,Furniture,Chairs,146.12,94.71
+P038,Office Chairs Model 2,Furniture,Chairs,260.48,167.52
+P039,Office Chairs Model 3,Furniture,Chairs,103.24,44.62
+P040,Task Chairs Model 1,Furniture,Chairs,185.54,112.59
+P041,Task Chairs Model 2,Furniture,Chairs,586.43,385.65
+P042,Task Chairs Model 3,Furniture,Chairs,405.31,184.1
+P043,Desks Model 1,Furniture,Tables,429.55,272.16
+P044,Desks Model 2,Furniture,Tables,467.7,335.73
+P045,Desks Model 3,Furniture,Tables,456.98,259.75
+P046,Conference Tables Model 1,Furniture,Tables,115.88,72.99
+P047,Conference Tables Model 2,Furniture,Tables,480.89,209.51
+P048,Conference Tables Model 3,Furniture,Tables,114.56,55.02
+P049,Bookcases Model 1,Furniture,Storage,211.6,129.96
+P050,Bookcases Model 2,Furniture,Storage,394.53,185.21
+P051,Bookcases Model 3,Furniture,Storage,242.73,172.91
+P052,Cabinets Model 1,Furniture,Storage,512.79,333.91
+P053,Cabinets Model 2,Furniture,Storage,401.98,244.08
+P054,Cabinets Model 3,Furniture,Storage,568.02,284.51
+P055,Drinkware Model 1,Home & Lifestyle,Kitchen,83.39,48.48
+P056,Drinkware Model 2,Home & Lifestyle,Kitchen,132.85,88.97
+P057,Drinkware Model 3,Home & Lifestyle,Kitchen,190.89,135.23
+P058,Small Appliances Model 1,Home & Lifestyle,Kitchen,108.39,73.98
+P059,Small Appliances Model 2,Home & Lifestyle,Kitchen,159.15,113.52
+P060,Small Appliances Model 3,Home & Lifestyle,Kitchen,64.92,38.4
+P061,Desk Lamps Model 1,Home & Lifestyle,Lighting,52.21,37.4
+P062,Desk Lamps Model 2,Home & Lifestyle,Lighting,193.89,94.47
+P063,Desk Lamps Model 3,Home & Lifestyle,Lighting,85.77,41.29
+P064,Floor Lamps Model 1,Home & Lifestyle,Lighting,183.54,124.07
+P065,Floor Lamps Model 2,Home & Lifestyle,Lighting,25.13,10.77
+P066,Floor Lamps Model 3,Home & Lifestyle,Lighting,129.25,83.84
+P067,Vacuums Model 1,Home & Lifestyle,Cleaning,110.05,63.21
+P068,Vacuums Model 2,Home & Lifestyle,Cleaning,96.51,57.51
+P069,Vacuums Model 3,Home & Lifestyle,Cleaning,76.04,53.16
+P070,Air Purifiers Model 1,Home & Lifestyle,Cleaning,138.36,90.51
+P071,Air Purifiers Model 2,Home & Lifestyle,Cleaning,63.09,43.19
+P072,Air Purifiers Model 3,Home & Lifestyle,Cleaning,84.21,42.87
